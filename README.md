@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Balaji S — SEO Analyst Portfolio
 
-## Getting Started
+A Next.js portfolio website presenting SEO experience, selected client case studies, historical project results, supporting evidence, skills, certifications and a downloadable resume.
 
-First, run the development server:
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+The project is configured for Netlify with the `@netlify/plugin-nextjs` plugin. When the connected GitHub repository receives a push to the production branch, Netlify should build and publish the updated site automatically.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Evidence assets
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Project reports and screenshots are stored in `public/evidence/`. The downloadable resume is stored in `public/resume/Balaji_SEO_Resume.pdf`.
 
-## Deploy on Vercel
+Before making the repository public, confirm that you have permission to publish client reports and screenshots. Redact confidential account identifiers, personal data, contact details and any commercially sensitive information.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Reporting note
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Case-study metrics are historical figures transcribed from the supplied resume and project reports. They are not current live rankings or guaranteed outcomes. Resume-reported figures are identified where the corresponding before-and-after source export is not available.
